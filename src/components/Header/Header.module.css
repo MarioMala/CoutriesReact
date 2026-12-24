@@ -1,0 +1,42 @@
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	min-height: 5rem;
+    width: 80vw;
+	margin: 1rem;
+	box-shadow: 0 2px 2px -1px rgba(5, 5, 5, 0.75);
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	width: 50%;
+	height: 100%;
+	padding-left: 2rem;
+}
+
+.mode {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 15px 15px;
+	border-radius: .5rem;
+	margin-right: 1rem;
+	cursor: pointer;
+    transition: transform .5s ease-in-out;
+}
+
+.mode:hover {
+    transform: scale(1.1);
+}
+
+.mode img {
+	width: 100%;
+}
+
+.mode span {
+	padding-left: 0.5rem;
+	padding-right: 2rem;
+	font-weight: bold;
+}

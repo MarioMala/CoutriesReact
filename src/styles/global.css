@@ -1,0 +1,53 @@
+/** @format */
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+li {
+	list-style: none;
+}
+
+h1,
+h2 {
+	font-weight: 900;
+}
+
+h1 {
+	font-size: 2.5rem;
+}
+
+h2 {
+	font-size: 2rem;
+}
+
+h3 {
+	font-size: 1.5rem;
+}
+
+button {
+	cursor: pointer;
+}
+
+body {
+	font-size: var(--font-size-default);
+	font-family: var(--fontTeko);
+	color: var(--font-color-basic);
+	background-color: var(--bcg-basic);
+}
+
+a {
+	cursor: pointer;
+	text-decoration: none;
+	color: var(--link-color);
+	font-size: 1.5rem;
+}
+
+#root {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-height: 100vh;
+}
