@@ -1,0 +1,44 @@
+/** @format */
+
+.searchBox {
+    width: 80%;
+	display: flex;
+	margin: 1rem;
+	margin-bottom: 3rem;
+	justify-content: space-between;
+	align-items: center;
+	height: 5vh;
+    border-bottom: 2px solid var(--font-color-basic);
+}
+
+.searchBox input {
+	width: 30%;
+	height: 100%;
+	font-size: 1rem;
+	padding-left: 0.5rem;
+    margin-bottom: 1rem;
+	border: none;
+	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
+	border-radius: 5px;
+	outline: none;
+}
+
+.searchBox input:focus {
+	border: 2px solid var(--font-color);
+}
+
+.searchBox select {
+	width: 20%;
+	height: 100%;
+	font-size: 1rem;
+	border: none;
+    margin-bottom: 1rem;
+	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
+	outline: none;
+    padding: 1rem;
+	border-radius: 5px;
+}
+
+.searchBox select:focus {
+	border: 2px solid var(--font-color);
+}
