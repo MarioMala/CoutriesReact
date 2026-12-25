@@ -1,14 +1,14 @@
 /** @format */
 
 .searchBox {
-    width: 80%;
+	width: 80%;
 	display: flex;
 	margin: 1rem;
 	margin-bottom: 3rem;
 	justify-content: space-between;
 	align-items: center;
 	height: 5vh;
-    border-bottom: 2px solid var(--font-color-basic);
+	border-bottom: 2px solid var(--font-color-basic);
 }
 
 .searchBox input {
@@ -16,7 +16,7 @@
 	height: 100%;
 	font-size: 1rem;
 	padding-left: 0.5rem;
-    margin-bottom: 1rem;
+	margin-bottom: 1rem;
 	border: none;
 	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
 	border-radius: 5px;
@@ -32,10 +32,10 @@
 	height: 100%;
 	font-size: 1rem;
 	border: none;
-    margin-bottom: 1rem;
+	margin-bottom: 1rem;
 	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
 	outline: none;
-    padding: 1rem;
+	padding: 1rem;
 	border-radius: 5px;
 }
 
@@ -43,6 +43,11 @@
 	border: 2px solid var(--font-color);
 }
 
-.coutryBit {
-	display: flex;
+.coutryBox {
+	display: grid;
+	grid-template-columns: 20% 20% 20% 20%;
+	gap: 1rem;
+	justify-content: center;
+	justify-items: center;
+	align-items: center;
 }
