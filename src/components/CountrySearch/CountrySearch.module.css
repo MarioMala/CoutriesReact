@@ -42,3 +42,7 @@
 .searchBox select:focus {
 	border: 2px solid var(--font-color);
 }
+
+.coutryBit {
+	display: flex;
+}
